@@ -18,6 +18,11 @@ Priority Queues
 - Dynamic Memory
 - Recursive Algorithm 
 
+
+Author:
+Abel Godoy
+
+
 Compile:
 ```bash
 g++ src/main.cpp -o main
